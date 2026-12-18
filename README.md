@@ -1,5 +1,3 @@
-## Creator/Dev: tubakhxn
-
 # Reinforcement Learning Trading Agent
 
 This project implements a pure Python Deep Q-Learning trading agent for financial markets. It uses synthetic price data, a custom trading environment, and PyTorch for the agent. All graphs are displayed in pop-up windows using matplotlib.
